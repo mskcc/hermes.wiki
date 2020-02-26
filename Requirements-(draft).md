@@ -1,13 +1,25 @@
 # SEQOSYSTEM
 ## Questions
 * What sort of information would we want to pull from DMP — can we get everything we need with just an MRN, will we have to filter/search through that information?
+   - We should be able to get all things we need via MRN. 
 * How soon will LIMS push updates to Voyager?
+   - I am not sure what Updates we are referring to here.
 * What fields will individuals typically filter/search though?
-* What fields do want to display in the sample table?
+   - Date sample entered the system
+   - CMO Sample ID
+   - CMO Patient ID
+   - MRN (For PM and people who have permissions)
+   - CANCER TYPE (Oncotree Code [http://oncotree.mskcc.org/#/home])
+   - DMP ID (when available, can be multiple)
+   - Related CMO Sample IDs (Additional CMO Sample Ids associated with same MRN)
+   - Project ID
+
+* What fields do you want to display in the sample table?
+   - It can be the same as above with addition of Sample Status. 
 ## Non-functional Requirements
 * Dockerized
 * Data model should not include any ACCESS-specific features
-* Sample tracking should be built separate from Voyager integration
+* Sample tracking should be built separately from Voyager integration
 ## Data I/O
 * Access Sample Tracker integration
 	* Pull MRN, project name, project status, 2D Barcode, potentially some other identifying information like study code
