@@ -1,6 +1,6 @@
 # SEQOSYSTEM
 ## Questions
-* What sort of information would we want to pull from DNP — can we get everything we need with just an MRN, will we have to filter/search through that information?
+* What sort of information would we want to pull from DMP — can we get everything we need with just an MRN, will we have to filter/search through that information?
 * How soon will LIMS push updates to Voyager?
 * What fields will individuals typically filter/search though?
 * What fields do want to display in the sample table?
