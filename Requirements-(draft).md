@@ -51,6 +51,9 @@
 	* ACL
 
 ## Interface
+* An uploading interface for PI's to upload information, which goes to the holding area.
+* A data check interface for PM's to review the uploaded information, modify as required and do the upload of the data from holding area to the database
+* A data review interface for PMs to modify/upload information to different parts of the database.
 * Table view of samples, collapsible by project/pool.
 	* Fields include:
 		* MRN, Each Workflow and whether its status, Project/Pool name, Project Status
